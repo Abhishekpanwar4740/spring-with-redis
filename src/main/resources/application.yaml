@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: redis-spring
+server:
+  port: 6003
+city-api:
+  base:
+    url: http://localhost:3030/open-city-api/
+
